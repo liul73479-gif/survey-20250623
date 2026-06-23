@@ -237,7 +237,7 @@ function ec(){
   var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='survey_'+new Date().toISOString().slice(0,10)+'.csv';a.click();st('\u5bfc\u51fa\u6210\u529f')
 }if(!e.target.closest('input,textarea,select')){if(e.key==='ArrowRight')ns();if(e.key==='ArrowLeft')ps()}});
 document.getElementById('loginPass').addEventListener('keydown',function(e){if(e.key==='Enter')doLogin()});
-ra();
+document.addEventListener('DOMContentLoaded',function(){ra()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){hideLogin();closeDetail()}if(!e.target.closest('input,textarea,select')){if(e.key==='ArrowRight')ns();if(e.key==='ArrowLeft')ps()}});
 if(TOKEN){ld();showAdmin()}
 </script>
