@@ -238,7 +238,7 @@ function ec(){
 }if(!e.target.closest('input,textarea,select')){if(e.key==='ArrowRight')ns();if(e.key==='ArrowLeft')ps()}});
 document.getElementById('loginPass').addEventListener('keydown',function(e){if(e.key==='Enter')doLogin()});
 ra();
-document.addEventListener('keydown',...);
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){hideLogin();closeDetail()}if(!e.target.closest('input,textarea,select')){if(e.key==='ArrowRight')ns();if(e.key==='ArrowLeft')ps()}});
 if(TOKEN){ld();showAdmin()}
 </script>
 </body></html>
